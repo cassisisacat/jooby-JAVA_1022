@@ -110,7 +110,7 @@
     <undertow.version>2.4.4.Final</undertow.version>
     <jetty.version>12.1.14</jetty.version>
     <netty.version>4.2.19.Final</netty.version>
-    <vertx.version>5.2.1</vertx.version>
+    <vertx.version>5.2.4</vertx.version>
 
     <!--OpenAPI-->
     <swagger.version>2.2.55</swagger.version>
@@ -1626,7 +1626,7 @@
                 </sortPom>
               </pom>
               <java>
-                <toggleOffOn />
+                <toggleOffOn/>
                 <googleJavaFormat>
                   <reflowLongStrings>true</reflowLongStrings>
                 </googleJavaFormat>
