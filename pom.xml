@@ -203,7 +203,7 @@
     <npm.version>10.9.3</npm.version>
 
     <!-- Jooby  -->
-    <jooby.version>${project.version}</jooby.version>
+    <jooby.version>4.7.0</jooby.version>
     <jooby-maven-plugin.version>${jooby.version}</jooby-maven-plugin.version>
     <javadoc.excludes>io.jooby.internal.*</javadoc.excludes>
     <maven.javadoc.failOnError>false</maven.javadoc.failOnError>
@@ -1626,7 +1626,7 @@
                 </sortPom>
               </pom>
               <java>
-                <toggleOffOn />
+                <toggleOffOn/>
                 <googleJavaFormat>
                   <reflowLongStrings>true</reflowLongStrings>
                 </googleJavaFormat>
